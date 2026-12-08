@@ -1,3 +1,5 @@
+<a href="https://app.toughtongueai.com/collections/677e38473df2a2a45567fbf4/?utm_source=github&utm_medium=banner&utm_campaign=system-design-interview-handbook"><img src="assets/banner.png" alt="System Design Interview Handbook: question bank, interview loop, videos and AI mock interviews" width="100%"></a>
+
 # System Design Interview Handbook
 
 A free, practical handbook for the system design round: the framework, the numbers, the building blocks, 160+ real-style questions by category, and voice mock interviews you can take tonight.
